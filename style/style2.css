@@ -1,0 +1,541 @@
+/* General Settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f8fafc;
+    color: #111827;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    background-color: #f3eeff;
+    padding: 20px 24px;
+    float: none;
+    position: relative;
+    top: 0;
+    border-bottom: 1px solid #e4d6f8;
+}
+
+.logo {
+    color: #111827;
+    font-size: 22px;
+    font-weight: bold;
+    width: 25%;
+    float: left;
+}
+
+.logo span {
+    color: #8b5cf6;
+}
+
+.navbar nav {
+    width: 55%;
+    padding-top: 5px;
+}
+
+.navbar nav a {
+    color: #4b5563;
+    margin: 0 15px;
+}
+
+.nav-btn {
+    background-color: #8b5cf6;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    float: right;
+    position: absolute;
+    top: 17%;
+    right: 5%;
+}
+
+/* Hero Section */
+
+.hero {
+    width: 100%;
+    padding: 130px 5% 700px;
+    background-color: #ffffff;
+    position: relative;
+
+}
+
+.hero-content {
+    width: 48%;
+    padding: 20px;
+    float: left;
+}
+
+.hero-content {
+    width: 48%;
+    padding: 20px;
+    float: left;
+}
+
+.tag {
+    color: #8b5cf6;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #111827;
+}
+
+.hero h1 span {
+    color: #8b5cf6;
+}
+
+.hero-content p {
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+.hero-buttons {
+    float: left;
+    margin-top: 25px;
+    width: 100%;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 13px 20px;
+    margin-right: 12px;
+    border-radius: 8px;
+}
+
+.add-to-cart-btn {
+    background-color: #8b5cf6;
+    color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    display: block;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-to-wishlist-btn {
+    background-color: #ffffff;
+    color: #111827;
+    border: 1px solid #e5e7eb;
+    padding: 15px 20px;
+    border-radius: 8px;
+    display: block;
+    text-align: center;
+    width: 100%;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.product-price {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.price-current {
+    font-size: 38px;
+    font-weight: bold;
+    color: #111827;
+    margin-right: 15px;
+}
+
+.price-old {
+    font-size: 24px;
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.price-installment {
+    width: 100%;
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 48%;
+    padding: 15px;
+    float: right;
+    background-color: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+}
+
+.img-frame {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.img-frame img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+
+/* Section Headings */
+
+.section {
+    width: 100%;
+    padding: 55px 5%;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading span {
+    color: #8b5cf6;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    color: #111827;
+    font-size: 28px;
+}
+
+.section-heading p {
+    color: #6b7280;
+}
+
+
+/* Features Section */
+
+.features {
+    background-color: #f8fafc; 
+    padding: 55px 5%;
+    float: left;
+    width: 100%;
+}
+
+.feature-card {
+    width: 30%;
+    padding: 22px;
+    margin: 1.5%;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    float: left;
+
+}
+
+.feature-icon {
+    width: 55px;
+    background-color: #f3e8ff;
+    padding: 13px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font-size: 24px;
+}
+
+.feature-card span {
+    color: #8b5cf6;
+}
+
+.feature-card h3 {
+    color: #111827;
+}
+
+.feature-card p {
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+
+/* Reviews Section */
+
+.reviews {
+    background-color: #f8fafc;
+    padding: 55px 5%;
+    float: left;
+    width: 100%;
+}
+
+.review-card {
+    width: 47%;
+    height: auto;
+    min-height: 250px;
+    padding: 15px;
+    margin: 1%;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    float: left;
+}
+
+.customer {
+    display: inline-block;
+}
+
+.customer img {
+    width: 55px;
+    height: 55px;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+
+.customer span {
+    color: #8b5cf6;
+}
+
+.stars {
+    color: #fbbf24;
+    margin-top: 15px;
+}
+
+.review-card p {
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+.load-more-container {
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.load-more-btn {
+    background-color: #8b5cf6;
+    color: #ffffff;
+    padding: 15px 40px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+
+/* Related Products */
+
+.products {
+    background-color: #ffffff;
+    padding: 55px 5%;
+    float: left;
+    width: 100%;
+}
+
+.product-card {
+    width: 23%;
+    padding: 15px;
+    margin: 1%;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    float: left;
+}
+
+.product-image {
+    width: 100%;
+    height: 180px;
+    background-color: #f3f4f6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.product-card > span {
+    display: block;
+    color: #8b5cf6;
+    margin-top: 15px;
+}
+
+.product-card h3 {
+    color: #111827;
+}
+
+.product-card p {
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.view-all-container {
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.view-all-btn {
+    background-color: #ffffff;
+    color: #8b5cf6;
+    padding: 15px 40px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+    border: 1px solid #8b5cf6;
+    transition: 0.3s;
+}
+
+
+/* Footer */
+
+.footer {
+    width: 100%;
+    padding: 45px 5% 20px;
+    background-color: #111827;
+    color: #ffffff;
+    float: left;
+}
+
+.footer-container {
+    width: 100%;
+    padding: 0px 0 100px 0;
+}
+
+.footer-about {
+    width: 30%;
+    padding-right: 20px;
+    float: left;
+}
+
+.footer-about h2 span {
+    color: #8b5cf6;
+}
+
+.footer-about p {
+    color: #9ca3af;
+    line-height: 1.6;
+}
+
+.footer-links {
+    width: 23%;
+    float: right;
+    margin-top: 45px;
+}
+
+.footer-links h3 {
+    color: #8b5cf6;
+}
+
+.footer-links span {
+    display: block;
+    color: #9ca3af;
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #374151;
+    width: 100%;
+    margin-top: 30px;
+    padding-top: 15px;
+    color: #9ca3af;
+    float: left;
+}
+
+.footer-bottom p {
+    display: inline;
+    margin-right: 15px;
+}
+
+
+/* BONUS: Hover Effects */
+
+/* Navbar Links */
+
+.navbar nav a:hover {
+    color: #8b5cf6;
+    transition: 0.3s;
+}
+
+/* Buttons */
+
+.nav-btn:hover,
+.primary-btn:hover {
+    background-color: #7c3aed;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background-color: #f3e8ff;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #7c3aed;
+    transition: 0.3s;
+}
+
+.add-to-wishlist-btn:hover {
+    background-color: #f8fafc;
+    transition: 0.3s;
+}
+
+.load-more-btn:hover {
+    background-color: #7c3aed;
+    transition: 0.3s;
+}
+
+.view-all-btn:hover {
+    background-color: #f3e8ff;
+    transition: 0.3s;
+}
+
+/* Feature Cards */
+
+.feature-card:hover {
+    background-color: #f8fafc;
+    border: 1px solid #8b5cf6;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Review Cards */
+
+.review-card:hover {
+    border: 1px solid #8b5cf6;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Product Cards */
+
+.product-card:hover {
+    border: 1px solid #8b5cf6;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.product-card img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Footer Text */
+
+.footer-links span:hover {
+    color: #8b5cf6;
+    transition: 0.3s;
+}
